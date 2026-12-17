@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/WEB_Profile_Luthfi/static/css/main.cd5e6f85.css",
-    "main.js": "/WEB_Profile_Luthfi/static/js/main.d4fc836b.js",
+    "main.js": "/WEB_Profile_Luthfi/static/js/main.efbd365e.js",
     "static/css/64.bba8fa55.chunk.css": "/WEB_Profile_Luthfi/static/css/64.bba8fa55.chunk.css",
     "static/js/64.7d8ca784.chunk.js": "/WEB_Profile_Luthfi/static/js/64.7d8ca784.chunk.js",
     "static/css/769.b3cbb36b.chunk.css": "/WEB_Profile_Luthfi/static/css/769.b3cbb36b.chunk.css",
@@ -36,7 +36,7 @@
     "static/media/stegolab.svg": "/WEB_Profile_Luthfi/static/media/stegolab.6a35481223fb6cc91b804bacdb1796fc.svg",
     "static/media/talksCardBack.svg": "/WEB_Profile_Luthfi/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.cd5e6f85.css.map": "/WEB_Profile_Luthfi/static/css/main.cd5e6f85.css.map",
-    "main.d4fc836b.js.map": "/WEB_Profile_Luthfi/static/js/main.d4fc836b.js.map",
+    "main.efbd365e.js.map": "/WEB_Profile_Luthfi/static/js/main.efbd365e.js.map",
     "64.bba8fa55.chunk.css.map": "/WEB_Profile_Luthfi/static/css/64.bba8fa55.chunk.css.map",
     "64.7d8ca784.chunk.js.map": "/WEB_Profile_Luthfi/static/js/64.7d8ca784.chunk.js.map",
     "769.b3cbb36b.chunk.css.map": "/WEB_Profile_Luthfi/static/css/769.b3cbb36b.chunk.css.map",
@@ -44,6 +44,6 @@
   },
   "entrypoints": [
     "static/css/main.cd5e6f85.css",
-    "static/js/main.d4fc836b.js"
+    "static/js/main.efbd365e.js"
   ]
 }
