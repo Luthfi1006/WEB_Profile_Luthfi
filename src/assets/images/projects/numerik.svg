@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Metode Numerik Newton-Raphson / Regula-Falsi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#131f38"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <rect x="1.5" y="1.5" width="1197" height="672" rx="18" fill="none" stroke="#00f0ff" stroke-opacity="0.28" stroke-width="3"/>
+
+  <g stroke="url(#accent)" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M42 92V44h48"/>
+    <path d="M1158 44h-48v48"/>
+    <path d="M42 583v48h48"/>
+    <path d="M1158 631h-48v-48"/>
+  </g>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#f8fafc">Metode Numerik</text>
+  <text x="600" y="366" text-anchor="middle" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#00f0ff">Newton-Raphson / Regula-Falsi</text>
+
+  <rect x="430" y="418" width="340" height="52" rx="26" fill="#00f0ff" fill-opacity="0.10" stroke="#00f0ff" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="600" y="452" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="22" fill="#00f0ff" letter-spacing="1.5">SCREENSHOT MENYUSUL</text>
+
+  <text x="600" y="540" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="20" fill="#94a3b8">Ganti file ini dengan tangkapan layar asli</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="SMPN">
+  <defs>
+    <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#0b1220"/>
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="none" stroke="url(#lg2)" stroke-width="6"/>
+  <text x="128" y="146" text-anchor="middle" font-family="Montserrat, Segoe UI, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#lg2)">SMPN</text>
+</svg>
