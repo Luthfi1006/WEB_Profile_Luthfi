@@ -6,6 +6,13 @@
     url("./assets/fonts/Agustina.woff") format("woff");
   font-display: swap;
 }
+
+/* Safety net: react-reveal leaves sections at opacity:0 until a scroll
+   trigger fires. Anchor jumps / instant scrolls (common on mobile) can skip
+   that trigger and leave a whole section invisible. Content must always win. */
+.react-reveal {
+  opacity: 1 !important;
+}
 @font-face {
   font-family: "Montserrat";
   src: local("Montserrat"),
