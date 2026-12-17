@@ -327,8 +327,12 @@ const bigProjects = {
         "(Proyek tim · Peran: backend, QA & dokumentasi) Sistem manajemen pembelajaran daring dengan tiga peran (Admin/Dosen/Mahasiswa): 16 pertemuan per kelas, presensi digital berbasis state machine, tugas & kuis interaktif, gatekeeping kehadiran ≥70%, rekap nilai, dan audit trail.",
       footerLink: [
         {
+          name: "Live Demo",
+          url: "https://rpl-lms.vercel.app"
+        },
+        {
           name: "GitHub",
-          url: "https://github.com/Luthfi1006/lms-backend"
+          url: "https://github.com/Luthfi1006/rpl-lms"
         }
       ]
     },
