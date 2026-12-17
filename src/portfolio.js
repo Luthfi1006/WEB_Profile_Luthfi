@@ -51,7 +51,10 @@ const greeting = {
   subTitle: emoji(
     "Mahasiswa Informatika di Universitas PGRI Semarang 🎓 yang senang membangun aplikasi web, mengolah data spasial dengan GIS, dan mengeksplorasi keamanan informasi. Berbasis di Semarang & Pekalongan, Jawa Tengah."
   ),
-  resumeLink: "", // TODO: isi dengan link Google Drive CV/Resume untuk menampilkan tombol unduh
+  // Direct-download form of the public Google Drive CV file.
+  // Update the Drive file to update the resume shown on the site.
+  resumeLink:
+    "https://drive.google.com/uc?export=download&id=1rQweJKyhXWFSP50-sgEIJqOmXp-IzKry",
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -491,8 +494,8 @@ const podcastSection = {
 // Resume Section
 const resumeSection = {
   title: "Resume",
-  subtitle: "Feel free to download my resume",
-  display: false // Set true after resumeLink is filled in
+  subtitle: "Silakan unduh CV saya",
+  display: true // Set true after resumeLink is filled in
 };
 
 const contactInfo = {
